@@ -60,27 +60,34 @@ def main() -> None:
         print("Error: GitHub token not found. Please set GH_TOKEN or REPOLINTER_AUTO_TOKEN environment variable.")
         sys.exit(1)
 
-    org_name = os.getenv("ORG_NAME", "gw-ospo")
+    # One run per .txt list in metrics_data/reports/ (or just REPORT, if set).
+    report_dir = "metrics_data/reports"
+    reports = [os.getenv("REPORT")] if os.getenv("REPORT") else sorted(
+        f[:-4] for f in os.listdir(report_dir) if f.endswith(".txt")
+    )
 
     output_dir = "metrics_data/data"
     os.makedirs(output_dir, exist_ok=True)
-    filename = os.path.join(output_dir, f"metrics_{start_date}_to_{end_date}.json")
 
-    print(f"Generating Year in Review metrics data for {org_name} from {start_date} to {end_date}...")
-    print(f"Organization: {org_name}")
-    print(f"Period: {start_date} to {end_date}")
-    print(f"Output file: {filename}")
-    print("-" * 60)
+    for report in reports:
+        report_path = os.path.join(report_dir, f"{report}.txt")
+        filename = os.path.join(output_dir, f"metrics_{report}_{start_date}_to_{end_date}.json")
 
-    gen = GithubMetrics(token, filename=filename, log_history_start=start_date, log_history_end=end_date)
-    saved = gen.get_and_save_data(org_name=org_name)
-
-    if saved:
+        print(f"Generating Year in Review metrics data for {report} from {start_date} to {end_date}...")
+        print(f"Report: {report_path}")
+        print(f"Period: {start_date} to {end_date}")
+        print(f"Output file: {filename}")
         print("-" * 60)
-        print(f"Year in Review metrics data generated and saved to {filename}")
-    else:
-        print("Failed to generate Year in Review metrics data.")
-        sys.exit(1)
+
+        gen = GithubMetrics(token, filename=filename, log_history_start=start_date, log_history_end=end_date)
+        saved = gen.get_and_save_data(report_path=report_path)
+
+        if saved:
+            print("-" * 60)
+            print(f"Year in Review metrics data generated and saved to {filename}")
+        else:
+            print("Failed to generate Year in Review metrics data.")
+            sys.exit(1)
 
 
 if __name__ == "__main__":

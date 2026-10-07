@@ -1,7 +1,3 @@
-// Points at one generated snapshot from metrics_data/data/ (see scripts/generate_metrics.py).
-// Update this filename to feature a different run.
-const DATA_FILE = "metrics_2025-08-01_to_2026-08-01.json";
-
 const EMPTY_DATA = {
   period: { start: null, end: null },
   heat: { commits: 0, committers: 0 },
@@ -40,9 +36,9 @@ function uniqueLocations(repos) {
   return [...locations];
 }
 
-export async function loadYearInReviewData() {
+export async function loadYearInReviewData(dataFile) {
   try {
-    const res = await fetch(`data/${DATA_FILE}`);
+    const res = await fetch(`../data/${dataFile}`);
     const raw = await res.json();
     const repos = raw.repos || [];
 

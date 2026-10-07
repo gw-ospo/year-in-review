@@ -1,5 +1,10 @@
 ---
-permalink: /
+# One page per .txt list in metrics_data/reports/ (see src/_data/reports.js).
+pagination:
+  data: reports
+  size: 1
+  alias: report
+permalink: "/{{ report.slug }}/"
 layout:
 title: Home
 tags: website
@@ -494,7 +499,7 @@ eleventyExcludeFromCollections: true
 </footer>
 
 <script type="module">
-import { loadYearInReviewData } from './metrics-data.js';
+import { loadYearInReviewData } from '../metrics-data.js';
 
 // Populated from the generated metrics JSON once loadYearInReviewData()
 // resolves (see the bottom of this script) — everything on the page
@@ -809,7 +814,7 @@ function buildRepos(){
   });
 }
 
-loadYearInReviewData().then((data) => {
+loadYearInReviewData('{{ report.file }}').then((data) => {
   DATA = data;
   if (data.period.start && data.period.end) {
     document.getElementById('eyebrowPeriod').textContent =

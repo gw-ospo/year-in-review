@@ -1,9 +1,7 @@
-# GW OSPOS PROJECT REGISTRY
 # one entry per line
 # "owner/repo" for a single repo,
 # org (no slash) to include an org and every public repo under it.
-# Used by scripts/generate_metrics.py in place of ORG_NAME-based org scanning.
-gw-ospo
+# Each .txt file in metrics_data/reports/ becomes its own page, named after the file.
 barah123/canis_lupus2.0
 Kalaga-Studio/danger-detection-with-ml
 sameerbatra1/Skill-Extraction-Tool-with-Reasoning

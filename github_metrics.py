@@ -330,39 +330,11 @@ class GithubMetrics:
 
     # ---- Orchestration -------------------------------------------------------
 
-    def get_data(self, org_name):
-        # If a project registry file is present, use it instead of scanning
-        # org_name's repos - one entry per line, either "owner/repo" (a
-        # single repo) or a  org (every public repo under it).
-        registry_path = "metrics_data/project_registry.txt"
-        repos = []
-        if os.path.exists(registry_path):
-            with open(registry_path) as f:
-                entries = [line.strip() for line in f if line.strip() and not line.startswith("#")]
-            for entry in entries:
-                self._check_rate_limit()
-                try:
-                    fetched = (
-                        [self.g.get_repo(entry)] if "/" in entry
-                        else self.g.get_organization(entry).get_repos(type="public")
-                    )
-                except Exception as e:
-                    print(f"Error getting {entry}: {e}")
-                    continue
-                for repo in fetched:
-                    self._check_rate_limit()
-                    if not repo.archived:  # archived repos don't count toward this year's review
-                        repos.append(repo)
-        else:
-            try:
-                org = self.g.get_organization(org_name)
-            except Exception as e:
-                print(f"Error getting organization {org_name}: {e}")
-                raise
-            for repo in org.get_repos(type="public"):
-                self._check_rate_limit()
-                if not repo.archived:  # archived repos don't count toward this year's review
-                    repos.append(repo)
+    def get_data(self, report_path):
+        # report_path lists one entry per line: "owner/repo" for a single
+        # repo, or an org name for every public repo under it.
+        with open(report_path) as f:
+            entries = [line.strip() for line in f if line.strip() and not line.startswith("#")]
 
         data = {
             "period": {"start": self.log_history_start, "end": self.log_history_end},
@@ -370,6 +342,21 @@ class GithubMetrics:
             "total_repo_count": 0,
             "repos": [],
         }
+
+        repos = []
+        for entry in entries:
+            try:
+                fetched = (
+                    [self.g.get_repo(entry)] if "/" in entry
+                    else self.g.get_organization(entry).get_repos(type="public")
+                )
+            except Exception as e:
+                print(f"Error getting {entry}: {e}")
+                continue
+            for repo in fetched:
+                self._check_rate_limit()
+                if not repo.archived:  # archived repos don't count toward this year's review
+                    repos.append(repo)
 
         total_repos = 0
         for repo in repos:
@@ -420,6 +407,6 @@ class GithubMetrics:
 
         return self.filename
 
-    def get_and_save_data(self, org_name):
-        data = self.get_data(org_name)
+    def get_and_save_data(self, report_path):
+        data = self.get_data(report_path)
         return self.save_data(data)
