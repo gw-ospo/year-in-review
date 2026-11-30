@@ -1,0 +1,45 @@
+{
+  "period": {
+    "start": "2025-11-07",
+    "end": "2026-11-07"
+  },
+  "generated_at": "2026-10-28T14:55:31.204975+00:00",
+  "total_repo_count": 1,
+  "repos": [
+    {
+      "name": "DNSC4211-Group4",
+      "url": "https://github.com/joodalfadhel/DNSC4211-Group4",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 4,
+      "commits_per_week": {
+        "2026-W37": 4
+      },
+      "contributors": [
+        {
+          "name": "klarawalny",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "joodalfadhel",
+          "location": "washington, d.c.",
+          "company": "George Washington University ",
+          "commit_count": 3,
+          "is_new": true
+        }
+      ],
+      "committer_count": 2,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 2,
+      "data_complete": true
+    }
+  ],
+  "top_repos_by_commits": [
+    "DNSC4211-Group4"
+  ]
+}

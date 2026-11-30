@@ -1,0 +1,1062 @@
+{
+  "period": {
+    "start": "2025-12-01",
+    "end": "2026-12-01"
+  },
+  "generated_at": "2026-11-30T16:46:48.876707+00:00",
+  "total_repo_count": 35,
+  "repos": [
+    {
+      "name": ".github",
+      "url": "https://github.com/gw-ospo/.github",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 1,
+      "commits_per_week": {
+        "2026-W40": 1
+      },
+      "contributors": [
+        {
+          "name": "labarba",
+          "location": "Washington, DC",
+          "company": "The George Washington University",
+          "commit_count": 1,
+          "is_new": false
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 0,
+      "watchers_count": 2,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "jupyter-book-template",
+      "url": "https://github.com/gw-ospo/jupyter-book-template",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 1,
+      "watchers_count": 4,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "community",
+      "url": "https://github.com/gw-ospo/community",
+      "description": "A repository for the discussion forum, and community building activities",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 2,
+      "watchers_count": 4,
+      "forks_count": 1,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "oss-licensing",
+      "url": "https://github.com/gw-ospo/oss-licensing",
+      "description": "A short course on Open Source Software Licensing Essentials for Research and Education",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 7,
+      "watchers_count": 4,
+      "forks_count": 2,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "quarto-manuscript-template",
+      "url": "https://github.com/gw-ospo/quarto-manuscript-template",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 1,
+      "watchers_count": 4,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "quarto-python-autodoc-template",
+      "url": "https://github.com/gw-ospo/quarto-python-autodoc-template",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 4,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "quarto-book-template",
+      "url": "https://github.com/gw-ospo/quarto-book-template",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 4,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "python-dev-tools-workshop-2024",
+      "url": "https://github.com/gw-ospo/python-dev-tools-workshop-2024",
+      "description": "Local Development Tools for Python Programming",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "version-control-workshop-2024",
+      "url": "https://github.com/gw-ospo/version-control-workshop-2024",
+      "description": "Version Control Basics (Collaborating through Code)",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 1,
+      "watchers_count": 0,
+      "forks_count": 1,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "institutional-innovation-grapher",
+      "url": "https://github.com/gw-ospo/institutional-innovation-grapher",
+      "description": "This repository contains scripts for collecting and analyzing data about open source activity associated with a university or institution",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "organizing-python-apps-workshop-2024",
+      "url": "https://github.com/gw-ospo/organizing-python-apps-workshop-2024",
+      "description": "Organizing Code for Python Applications",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "open-science-workshop-2024",
+      "url": "https://github.com/gw-ospo/open-science-workshop-2024",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "gw-open-source-stickers",
+      "url": "https://github.com/gw-ospo/gw-open-source-stickers",
+      "description": "Stickers made by the community that anyone can download and print",
+      "errors": [],
+      "total_commit_count": 1,
+      "commits_per_week": {
+        "2026-W07": 1
+      },
+      "contributors": [
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 1,
+          "is_new": false
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 2,
+      "watchers_count": 0,
+      "forks_count": 3,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "quality-control-workshop-2024",
+      "url": "https://github.com/gw-ospo/quality-control-workshop-2024",
+      "description": "Software Quality Control Workshop in Python",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "open_source_survey_results",
+      "url": "https://github.com/gw-ospo/open_source_survey_results",
+      "description": "A Quarto site for presenting results from Open Source Program Office surveys",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "gwoscon2025",
+      "url": "https://github.com/gw-ospo/gwoscon2025",
+      "description": "publicly available details about the George Washington Open Source Conference for 2025",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 3,
+      "watchers_count": 6,
+      "forks_count": 8,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "version-control-tutorial",
+      "url": "https://github.com/gw-ospo/version-control-tutorial",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 1,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "open-source-workshop",
+      "url": "https://github.com/gw-ospo/open-source-workshop",
+      "description": "GW LAI Workshop - Join the Revolution: Open Source for Everyone",
+      "errors": [],
+      "total_commit_count": 13,
+      "commits_per_week": {
+        "2026-W06": 5,
+        "2026-W37": 6,
+        "2026-W40": 1,
+        "2026-W11": 1
+      },
+      "contributors": [
+        {
+          "name": "marianagranadosc",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "thomasrachko93",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "TayloredSuites",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "barah123",
+          "location": "United States of America",
+          "company": "GW University ",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "Vaishalij77",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "oliverwolyniec",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "JabbieM-10-25",
+          "location": "Washington, D.C.",
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "masayilenqobani",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 1,
+          "is_new": false
+        },
+        {
+          "name": "emhopper10",
+          "location": null,
+          "company": null,
+          "commit_count": 3,
+          "is_new": true
+        },
+        {
+          "name": "joodalfadhel",
+          "location": "washington, d.c.",
+          "company": "George Washington University ",
+          "commit_count": 1,
+          "is_new": false
+        }
+      ],
+      "committer_count": 11,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 16,
+      "merged_pr_count": 9,
+      "data_complete": true
+    },
+    {
+      "name": "os-challenge",
+      "url": "https://github.com/gw-ospo/os-challenge",
+      "description": "interactive drag & drop game to test your knowledge of open source.",
+      "errors": [],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 1,
+      "watchers_count": 0,
+      "forks_count": 1,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "curioss-patterns",
+      "url": "https://github.com/gw-ospo/curioss-patterns",
+      "description": "A public repository for the CURIOSS Patterns Practice",
+      "errors": [],
+      "total_commit_count": 215,
+      "commits_per_week": {
+        "2026-W21": 23,
+        "2026-W15": 3,
+        "2026-W07": 5,
+        "2026-W09": 1,
+        "2026-W12": 9,
+        "2026-W13": 4,
+        "2026-W17": 7,
+        "2026-W18": 42,
+        "2026-W19": 8,
+        "2026-W20": 10,
+        "2026-W23": 1,
+        "2026-W27": 9,
+        "2026-W31": 1,
+        "2026-W32": 18,
+        "2026-W10": 29,
+        "2026-W16": 9,
+        "2026-W33": 18,
+        "2025-W49": 3,
+        "2026-W11": 3,
+        "2026-W22": 3,
+        "2026-W34": 8,
+        "2026-W36": 1
+      },
+      "contributors": [
+        {
+          "name": "LauraLangdon",
+          "location": "SF Bay Area",
+          "company": "OSPO @ UC",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "kefortney",
+          "location": "Burlington, VT",
+          "company": "University of Vermont",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "virginiascarlett",
+          "location": "Santa Barbara, CA, USA",
+          "company": "University of California, Santa Barbara",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "joodalfadhel",
+          "location": "washington, d.c.",
+          "company": "George Washington University ",
+          "commit_count": 3,
+          "is_new": true
+        },
+        {
+          "name": "dpshelio",
+          "location": "London",
+          "company": "@UCL-ARC",
+          "commit_count": 8,
+          "is_new": true
+        },
+        {
+          "name": "RichardLitt",
+          "location": "P\u014dneke Wellington, Aotearoa New Zealand",
+          "company": "@sustainers",
+          "commit_count": 42,
+          "is_new": false
+        },
+        {
+          "name": "CharlotteCurioss",
+          "location": null,
+          "company": null,
+          "commit_count": 73,
+          "is_new": false
+        },
+        {
+          "name": "CiaraFlanagan",
+          "location": null,
+          "company": null,
+          "commit_count": 86,
+          "is_new": false
+        }
+      ],
+      "committer_count": 8,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "os-research-game",
+      "url": "https://github.com/gw-ospo/os-research-game",
+      "description": "interactive drag & drop game to assess research participants knowledge of open source.",
+      "errors": [],
+      "total_commit_count": 2,
+      "commits_per_week": {
+        "2026-W00": 2
+      },
+      "contributors": [
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 2,
+          "is_new": false
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "gwoscon2026",
+      "url": "https://github.com/gw-ospo/gwoscon2026",
+      "description": "publicly available details about the George Washington Open Source Conference for 2026",
+      "errors": [],
+      "total_commit_count": 2,
+      "commits_per_week": {
+        "2026-W00": 2
+      },
+      "contributors": [
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 2,
+          "is_new": false
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "oscon-openart",
+      "url": "https://github.com/gw-ospo/oscon-openart",
+      "description": "GW LAI Workshop - Join the Revolution: Open Source for Everyone",
+      "errors": [],
+      "total_commit_count": 18,
+      "commits_per_week": {
+        "2026-W11": 12,
+        "2026-W06": 5,
+        "2026-W16": 1
+      },
+      "contributors": [
+        {
+          "name": "aksharayt",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "Vaishalij77",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "barah123",
+          "location": "United States of America",
+          "company": "GW University ",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "TayloredSuites",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "thomasrachko93",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "marianagranadosc",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "joodalfadhel",
+          "location": "washington, d.c.",
+          "company": "George Washington University ",
+          "commit_count": 1,
+          "is_new": false
+        },
+        {
+          "name": "Sunilshah-7",
+          "location": "Arlington, VA",
+          "company": "George Washington University",
+          "commit_count": 11,
+          "is_new": false
+        }
+      ],
+      "committer_count": 8,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 2,
+      "merged_pr_count": 1,
+      "data_complete": true
+    },
+    {
+      "name": "C4GT",
+      "url": "https://github.com/gw-ospo/C4GT",
+      "description": "C4GT aims to build active open-source community around DPGs for sustainable DPI implementations",
+      "errors": [],
+      "total_commit_count": 16,
+      "commits_per_week": {
+        "2026-W12": 5,
+        "2026-W04": 2,
+        "2026-W06": 1,
+        "2026-W09": 2,
+        "2026-W11": 6
+      },
+      "contributors": [
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "bhanuprabhas",
+          "location": "Hyderabad",
+          "company": null,
+          "commit_count": 5,
+          "is_new": true
+        },
+        {
+          "name": "Sunilshah-7",
+          "location": "Arlington, VA",
+          "company": "George Washington University",
+          "commit_count": 10,
+          "is_new": true
+        }
+      ],
+      "committer_count": 3,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "un-reboot-the-earth-contribution",
+      "url": "https://github.com/gw-ospo/un-reboot-the-earth-contribution",
+      "description": "GW Hackathon Open Source Workshop - p5.js contribution",
+      "errors": [],
+      "total_commit_count": 20,
+      "commits_per_week": {
+        "2026-W11": 12,
+        "2026-W06": 5,
+        "2026-W14": 3
+      },
+      "contributors": [
+        {
+          "name": "aksharayt",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "Vaishalij77",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "barah123",
+          "location": "United States of America",
+          "company": "GW University ",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "TayloredSuites",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "thomasrachko93",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "marianagranadosc",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 3,
+          "is_new": false
+        },
+        {
+          "name": "joodalfadhel",
+          "location": "washington, d.c.",
+          "company": "George Washington University ",
+          "commit_count": 1,
+          "is_new": false
+        },
+        {
+          "name": "Sunilshah-7",
+          "location": "Arlington, VA",
+          "company": "George Washington University",
+          "commit_count": 10,
+          "is_new": false
+        }
+      ],
+      "committer_count": 9,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "year-in-review",
+      "url": "https://github.com/gw-ospo/year-in-review",
+      "description": "Generate a prototype \"Year in Review\" report of the OSPO's activity and impact.",
+      "errors": [],
+      "total_commit_count": 24,
+      "commits_per_week": {
+        "2026-W25": 1,
+        "2026-W30": 10,
+        "2026-W36": 3,
+        "2026-W37": 1,
+        "2026-W39": 1,
+        "2026-W29": 6,
+        "2026-W31": 2
+      },
+      "contributors": [
+        {
+          "name": "DinneK",
+          "location": "Denver, CO",
+          "company": "DSAC(Work), GSA (work) + personal projects",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "zionmich",
+          "location": null,
+          "company": null,
+          "commit_count": 3,
+          "is_new": true
+        },
+        {
+          "name": "joodalfadhel",
+          "location": "washington, d.c.",
+          "company": "George Washington University ",
+          "commit_count": 5,
+          "is_new": true
+        },
+        {
+          "name": "isaac-rtc",
+          "location": "New York, NY",
+          "company": null,
+          "commit_count": 6,
+          "is_new": true
+        },
+        {
+          "name": "kmsheikh",
+          "location": "Los Angeles, CA",
+          "company": null,
+          "commit_count": 9,
+          "is_new": true
+        }
+      ],
+      "committer_count": 5,
+      "stargazers_count": 1,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "gw-design-review",
+      "url": "https://github.com/gw-ospo/gw-design-review",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 9,
+      "commits_per_week": {
+        "2026-W35": 3,
+        "2026-W40": 6
+      },
+      "contributors": [
+        {
+          "name": "labarba",
+          "location": "Washington, DC",
+          "company": "The George Washington University",
+          "commit_count": 9,
+          "is_new": true
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 1,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "Markdown-viewer",
+      "url": "https://github.com/gw-ospo/Markdown-viewer",
+      "description": "Simple project to help view markdown files",
+      "errors": [],
+      "total_commit_count": 1,
+      "commits_per_week": {
+        "2026-W36": 1
+      },
+      "contributors": [
+        {
+          "name": "emhopper10",
+          "location": null,
+          "company": null,
+          "commit_count": 1,
+          "is_new": true
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "pals",
+      "url": "https://github.com/gw-ospo/pals",
+      "description": "PALS traces money from corporate PACs to individual candidates using [FEC bulk data](https://www.fec.gov/data/browse-data/?tab=bulk-data), then aligns each candidate with legislative scorecard ratings (e.g. HRC on LGBTQ+ equality, NRA on gun rights) to show how corporate political money lines up with legislative behavior.",
+      "errors": [],
+      "total_commit_count": 15,
+      "commits_per_week": {
+        "2026-W38": 15
+      },
+      "contributors": [
+        {
+          "name": "claude",
+          "location": null,
+          "company": "@anthropics",
+          "commit_count": 7,
+          "is_new": true
+        },
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 8,
+          "is_new": true
+        }
+      ],
+      "committer_count": 2,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 2,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "nava-summit-presentation",
+      "url": "https://github.com/gw-ospo/nava-summit-presentation",
+      "description": null,
+      "errors": [],
+      "total_commit_count": 8,
+      "commits_per_week": {
+        "2026-W39": 4,
+        "2026-W40": 4
+      },
+      "contributors": [
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 8,
+          "is_new": true
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "gwospo-brand",
+      "url": "https://github.com/gw-ospo/gwospo-brand",
+      "description": "Brand assets and design system for the GW OSPO",
+      "errors": [],
+      "total_commit_count": 6,
+      "commits_per_week": {
+        "2026-W40": 6
+      },
+      "contributors": [
+        {
+          "name": "labarba",
+          "location": "Washington, DC",
+          "company": "The George Washington University",
+          "commit_count": 6,
+          "is_new": true
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "gw-presentation",
+      "url": "https://github.com/gw-ospo/gw-presentation",
+      "description": "Agent skill to generate GW-branded presentation slides",
+      "errors": [],
+      "total_commit_count": 11,
+      "commits_per_week": {
+        "2026-W41": 11
+      },
+      "contributors": [
+        {
+          "name": "labarba",
+          "location": "Washington, DC",
+          "company": "The George Washington University",
+          "commit_count": 11,
+          "is_new": true
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 3,
+      "watchers_count": 0,
+      "forks_count": 1,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "todo-ai-agent-presentation",
+      "url": "https://github.com/gw-ospo/todo-ai-agent-presentation",
+      "description": "How the GW OSPO is using AI",
+      "errors": [],
+      "total_commit_count": 5,
+      "commits_per_week": {
+        "2026-W41": 2,
+        "2026-W42": 3
+      },
+      "contributors": [
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 5,
+          "is_new": true
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 2,
+      "watchers_count": 0,
+      "forks_count": 1,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "gw-accessibility-review",
+      "url": "https://github.com/gw-ospo/gw-accessibility-review",
+      "description": "A skill to help ensure OSPO outputs are accessible",
+      "errors": [],
+      "total_commit_count": 10,
+      "commits_per_week": {
+        "2026-W45": 1,
+        "2026-W35": 3,
+        "2026-W40": 6
+      },
+      "contributors": [
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 1,
+          "is_new": true
+        },
+        {
+          "name": "labarba",
+          "location": "Washington, DC",
+          "company": "The George Washington University",
+          "commit_count": 9,
+          "is_new": true
+        }
+      ],
+      "committer_count": 2,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    },
+    {
+      "name": "curioss-deep-dive-presentation",
+      "url": "https://github.com/gw-ospo/curioss-deep-dive-presentation",
+      "description": "How the GW OSPO is using AI",
+      "errors": [],
+      "total_commit_count": 8,
+      "commits_per_week": {
+        "2026-W41": 2,
+        "2026-W42": 3,
+        "2026-W45": 3
+      },
+      "contributors": [
+        {
+          "name": "david-lippert",
+          "location": "Arlington, Virginia",
+          "company": "George Washington University",
+          "commit_count": 8,
+          "is_new": true
+        }
+      ],
+      "committer_count": 1,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": true
+    }
+  ],
+  "top_repos_by_commits": [
+    "curioss-patterns",
+    "year-in-review",
+    "un-reboot-the-earth-contribution",
+    "oscon-openart",
+    "C4GT",
+    "pals",
+    "open-source-workshop",
+    "gw-presentation",
+    "gw-accessibility-review",
+    "gw-design-review"
+  ]
+}

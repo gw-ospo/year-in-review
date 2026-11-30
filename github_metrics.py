@@ -353,11 +353,14 @@ class GithubMetrics:
             except Exception as e:
                 print(f"Error getting {entry}: {e}")
                 continue
-            for repo in fetched:
-                self._check_rate_limit()
-                if not repo.archived:  # archived repos don't count toward this year's review
-                    repos.append(repo)
-
+            try:
+                for repo in fetched:
+                    self._check_rate_limit()
+                    if not repo.archived:  # archived repos don't count toward this year's review
+                        repos.append(repo)
+            except Exception as e:
+                print(f"Skipping {entry}: {e}")
+                continue
         total_repos = 0
         for repo in repos:
             total_repos += 1

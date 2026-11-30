@@ -1,0 +1,12 @@
+CURIOSSorg 
+VERSO-UVM 
+UT-OSPO 
+ucsc-ospo  
+berkeley-ospo 
+SU-OSPO
+oss-slu 
+sfi-lero  
+JH-OSPO 
+gt-ospo
+gw-ospo
+UCL/open-source
